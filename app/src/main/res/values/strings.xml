@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">MoviesApp</string>
+    <string name="heading_Text">Top Movies</string>
+    <string name="imageContentDesc">ImageHolder</string>
+    <string name="downloadBtnText">Download</string>
+    <string name="playBtnText">Play Online</string>
+    <string name="movieNameTxt">Your Movie Name</string>
+    <string name="movieRatingTxt">8/10</string>
+    <string name="ratingiconDescription">ratingIcon</string>
+</resources>
